@@ -10,16 +10,17 @@ export type LinkItem = {
   id: string;
   title: string;
   url: string;
+  icon?: string; // 제목 앞에 붙는 아이콘(이모지)
 };
 
 export const profile: Profile = {
-  name: "김근로",
-  bio: "세계 최강 바이브코더",
-  imageUrl: "/profile.svg",
+  name: "김개발",
+  bio: "풀스택 개발자 : 요즘에는 AI 개발에 관심이 많아요",
+  imageUrl: "https://placehold.co/208x208/orange/white/png",
 };
 
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com" },
-  { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
-  { id: "blog", title: "Blog", url: "https://example.com" },
+  { id: "github", title: "깃허브", url: "http://github.com/waymakerre-WM", icon: "❤️" },
+  { id: "blog", title: "블로그", url: "http://example.com", icon: "✍️" }, // TODO: 실제 블로그 주소로 교체
+  { id: "email", title: "이메일", url: "mailto:waymakerre@gmail.com", icon: "📧" },
 ];
